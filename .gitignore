@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# Push manually with 'gh auth refresh -s workflow' if desired
+.github/workflows/
+
